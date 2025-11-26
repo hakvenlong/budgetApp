@@ -50,6 +50,8 @@ Contributions are welcome! You can:
 
 Please fork the repository and create a pull request for your changes.
 
+Demo : budgetappspending.netlify.app
+
 License
 
 This project is open-source and free to use.
